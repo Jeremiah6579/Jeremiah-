@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undertale-Inspired Mini Battle</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Undertale-Inspired Mini Battle</h1>
+      <p class="subtitle">Dodge incoming projectiles and survive for 30 seconds.</p>
+
+      <section class="hud" aria-label="game status">
+        <div>HP: <span id="hp">20</span></div>
+        <div>Time: <span id="time">30.0</span>s</div>
+        <button id="startBtn" type="button">Start</button>
+      </section>
+
+      <canvas id="game" width="480" height="360" aria-label="battle arena"></canvas>
+      <p id="message" class="message">Press <strong>Start</strong>, then use arrow keys or WASD.</p>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
